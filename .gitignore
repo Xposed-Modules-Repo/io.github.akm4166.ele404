@@ -1,0 +1,7 @@
+# Publish only user-facing documents and explicitly added screenshots.
+*
+!/.gitignore
+!/README.md
+!/SUMMARY
+!/screenshots/
+!/screenshots/**
